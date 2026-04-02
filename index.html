@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Interactive Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      overflow-x: hidden;
+    }
+    .glow {
+      text-shadow: 0 0 10px rgba(255,255,255,0.7);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center p-6">
+    <h1 class="text-2xl font-bold glow">AURELL</h1>
+    <ul class="flex gap-6 text-sm">
+      <li><a href="#" class="hover:text-cyan-400">Home</a></li>
+      <li><a href="#" class="hover:text-cyan-400">About</a></li>
+      <li><a href="#" class="hover:text-cyan-400">Projects</a></li>
+      <li><a href="#" class="hover:text-cyan-400">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex flex-col justify-center items-center text-center">
+    <h2 class="text-5xl font-extrabold mb-4 glow">Future Interface</h2>
+    <p class="text-gray-300 max-w-md">A sleek, modern website with interactive UI and smooth animations.</p>
+    <button onclick="showAlert()" class="mt-6 px-6 py-3 bg-cyan-500 rounded-xl hover:bg-cyan-400 transition">Click Me</button>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="grid md:grid-cols-3 gap-6 p-10">
+    <div class="bg-white/10 p-6 rounded-2xl backdrop-blur hover:scale-105 transition">
+      <h3 class="text-xl font-semibold mb-2">Design</h3>
+      <p class="text-gray-300">Clean and modern UI inspired by digital interfaces.</p>
+    </div>
+    <div class="bg-white/10 p-6 rounded-2xl backdrop-blur hover:scale-105 transition">
+      <h3 class="text-xl font-semibold mb-2">Interaction</h3>
+      <p class="text-gray-300">Smooth hover effects and animations.</p>
+    </div>
+    <div class="bg-white/10 p-6 rounded-2xl backdrop-blur hover:scale-105 transition">
+      <h3 class="text-xl font-semibold mb-2">Responsive</h3>
+      <p class="text-gray-300">Works perfectly on all devices.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-6 text-gray-400">
+    © 2026 Aurell. All rights reserved.
+  </footer>
+
+  <script>
+    function showAlert() {
+      alert("Welcome to your interactive website!");
+    }
+  </script>
+
+</body>
+</html>
